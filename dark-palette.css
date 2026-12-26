@@ -1,0 +1,9 @@
+/* Optional dark palette: lighter selected tab/toolbar, darker tab strip/frame. */
+@media not ((forced-colors) or (-moz-native-theme)) {
+  :root:is([lwt-toolbar="dark"], [lwtheme-brighttext]) {
+    --toolbox-background-color: #18171E !important;
+    --toolbar-background-color: #393842 !important;
+    --tab-selected-bgcolor: #393842 !important;
+    --tab-background-color-selected: #393842 !important;
+  }
+}
