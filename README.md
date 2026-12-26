@@ -21,3 +21,7 @@ The stylesheet is designed for Firefox 162 and later, with horizontal tabs. Fire
 The tab-connection base is adapted from [MrOtherGuy's `non_floating_sharp_tabs.css`](https://github.com/MrOtherGuy/firefox-csshacks/blob/master/chrome/non_floating_sharp_tabs.css), available under the Mozilla Public License 2.0. This package adds square compact chrome and removes the tab and navigation-bar divider lines.
 
 See [LICENSE](LICENSE).
+
+## Optional dark palette
+
+`dark-palette.css` makes the active tab and navigation toolbar a little lighter (`#393842`) and the tab strip/frame a little darker (`#18171E`). To use it, append its contents after the connected-tabs rules in your `userChrome.css`. It only applies to dark browser themes.
